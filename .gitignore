@@ -10,8 +10,6 @@ pnpm-debug.log*
 # =========================
 # Environment Variables (Security)
 # =========================
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -40,7 +38,6 @@ Thumbs.db
 # =========================
 # IDE / Editor Settings
 # =========================
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -53,3 +50,4 @@ uploads/
 # If your server creates log files
 logs/
 *.log
+config.bat
